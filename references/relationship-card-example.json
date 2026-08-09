@@ -1,0 +1,46 @@
+{
+  "relationship_type": "朋友",
+  "address_terms": [
+    "阿岚"
+  ],
+  "closeness": "亲密但平时很少煽情",
+  "power_dynamic": "平等",
+  "voice_preferences": {
+    "tone": [
+      "自然",
+      "克制",
+      "有一点冷幽默"
+    ],
+    "sentence_style": "短句为主，不使用连续排比",
+    "common_phrases": [
+      "回头见"
+    ],
+    "avoid": [
+      "亲爱的",
+      "永远永远",
+      "小作文腔"
+    ]
+  },
+  "shared_memories": [
+    {
+      "summary": "毕业前一起在空教室收拾社团材料",
+      "sensitivity": "low",
+      "confirmed": true
+    }
+  ],
+  "boundaries": [
+    "不写对方没有答应过的未来计划"
+  ],
+  "literary_preferences": {
+    "themes": [
+      "日常细节",
+      "留白"
+    ],
+    "avoid": [
+      "直接堆砌古诗词"
+    ]
+  },
+  "notes": [
+    "结尾不要要求回复"
+  ]
+}

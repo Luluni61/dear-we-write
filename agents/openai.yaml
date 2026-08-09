@@ -1,0 +1,4 @@
+interface:
+  display_name: "同你写｜Dear, We Write"
+  short_description: "渐进理解真实关系，共写真诚具体且保护隐私的私人书信"
+  default_prompt: "使用 $dear-we-write，从最少信息开始，和我一起写一封真诚、具体且保护隐私的信。"
