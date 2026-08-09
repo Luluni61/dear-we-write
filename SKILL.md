@@ -85,7 +85,16 @@ description: Co-write deeply personalized, privacy-conscious Chinese letters and
 
 草稿必须优先服从用户的自然声音，再考虑“文学性”。具体细节优先于宏大判断；自然口语优先于辞藻堆砌。
 
-### 5. 使用文学语料
+### 5. 选择写作结构与文学语料
+
+需要决定信件如何展开时，先检索本 Skill 原创的写作结构卡：
+
+```bash
+python3 <skill-dir>/scripts/search_writing_structures.py \
+  --query "<关系、场景、语气等抽象词，不含私人信息>" --limit 5
+```
+
+结构卡只提供组织方式、追问方向和风险提醒，不提供可直接套用的正文。选中结构后，必须用事实账本中的真实材料填充；不要为了凑齐结构而编造细节。
 
 需要文学意象、典故或短引文时，读取 `references/literary-corpus-guide.md`，并使用：
 
@@ -94,7 +103,7 @@ python3 <skill-dir>/scripts/search_literary_corpus.py \
   --query "<抽象主题或情绪，不含私人信息>" --limit 5
 ```
 
-使用顺序：关系与真实经历 > 用户声音 > 文学素材。文学不得反客为主。
+使用顺序：关系与真实经历 > 用户声音 > 原创结构卡 > 文学素材。结构卡和文学都不得反客为主。
 
 默认只做意象、结构或思想启发；一封短信通常不直接引用，一封长信默认不超过一处短引。直接引用时，在正文之外提供简短来源卡。不要把搜索结果中的 `adaptation_note` 写成原文。
 
@@ -176,4 +185,5 @@ python3 <skill-dir>/scripts/relationship_card.py save \
 - 匿名关系卡示例：`references/relationship-card-example.json`
 - 文学语料准入、引用与扩充：`references/literary-corpus-guide.md`
 - 种子文学语料：`references/literary-seed.jsonl`
+- 原创写作结构卡：`references/writing-structure-cards.jsonl`
 - 质量评估与横测：`references/evaluation.md`
